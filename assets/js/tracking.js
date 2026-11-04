@@ -8,7 +8,7 @@
  */
 (() => {
   const CONFIG = {
-    ADS_ID: "",            // ör. "AW-123456789"
+    ADS_ID: "AW-18497164137", // Google Ads etiketi
     PHONE_LABEL: "",       // Telefon tıklaması dönüşüm etiketi, ör. "AbCdEfGhIjK"
     WHATSAPP_LABEL: "",    // WhatsApp tıklaması dönüşüm etiketi
     GA4_ID: "",            // İsteğe bağlı, ör. "G-XXXXXXXXXX"
