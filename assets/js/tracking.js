@@ -9,8 +9,8 @@
 (() => {
   const CONFIG = {
     ADS_ID: "AW-18497164137", // Google Ads etiketi
-    PHONE_LABEL: "",       // Telefon tıklaması dönüşüm etiketi, ör. "AbCdEfGhIjK"
-    WHATSAPP_LABEL: "",    // WhatsApp tıklaması dönüşüm etiketi
+    PHONE_LABEL: "kwIuCLim9LEdEOmmkfRE",    // "Kişi" dönüşümü (telefon)
+    WHATSAPP_LABEL: "kwIuCLim9LEdEOmmkfRE", // "Kişi" dönüşümü (WhatsApp)
     GA4_ID: "",            // İsteğe bağlı, ör. "G-XXXXXXXXXX"
     VALUE: 1,              // Dönüşüm değeri (TRY)
     CURRENCY: "TRY"
